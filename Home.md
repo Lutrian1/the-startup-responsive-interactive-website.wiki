@@ -10,7 +10,8 @@ Dit moet worden gebruikt:
 
 ### Typeface
 
-###Font sizes
+### Font sizes
+
 1. Heading 1
 
 1. Heading 2
