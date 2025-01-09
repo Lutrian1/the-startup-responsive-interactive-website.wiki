@@ -1,21 +1,13 @@
 # Styleguide - Kleuren die worden gebruikt en beredenering
 
-## In het kort (Van opdrachtgever)
-
-Dit moet worden gebruikt:
+## Styleguide - Color palette:
 
 ![Screenshot 2025-01-07 at 15 06 17](https://github.com/user-attachments/assets/093a4fe2-50c3-4d5e-ba9a-f585ba772332)
 
-## Typografie
+## Styleguide - Typografie (Fonts)
 
-### Typeface
+![Styleguide - Typografie (Fonts)](https://github.com/user-attachments/assets/89130e4d-e534-408c-ae98-e5f7e2a314fd)
 
-### Font sizes
+## Styleguide - Typografie (Fontguide)
 
-1. Heading 1
 
-1. Heading 2
-
-1. Heading 3
-
-1. Heading 4
