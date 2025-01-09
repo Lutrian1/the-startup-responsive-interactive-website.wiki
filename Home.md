@@ -6,7 +6,7 @@
 
 ## Styleguide - Typografie (Fonts)
 
-![Styleguide - Typografie (Fonts)](https://github.com/user-attachments/assets/89130e4d-e534-408c-ae98-e5f7e2a314fd)
+![Styleguide - Typografie (Fonts)](https://github.com/user-attachments/assets/86175867-41ed-4891-b5f8-12253d4fa81a)
 
 ## Styleguide - Typografie (Fontguide)
 
