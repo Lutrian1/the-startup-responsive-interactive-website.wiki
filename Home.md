@@ -12,4 +12,5 @@
 
 P = 16px ipv 14px (Zoals op de ABN Site), Dit is zodat het meteen al makkelijker leesbaar is.
 
-![Styleguide - Typografie (Fonts 2](https://github.com/user-attachments/assets/81d2c80c-3404-4548-aaae-5fa702c394e8)
+![Styleguide - Typografie (Fonts 2 (1)](https://github.com/user-attachments/assets/ff3b78a6-44e3-4261-b285-933910459ed9)
+
