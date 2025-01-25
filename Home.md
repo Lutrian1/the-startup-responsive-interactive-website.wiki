@@ -30,4 +30,7 @@ of:
 
 alhoewel deze componenten niet het belangrijkste zijn in de site, wil ik toch vragen hoe dit op te lossen. Wat zou je doen om dit beter te krijgen?
 
+## Debriefing
+
+[Briefing.pdf](https://github.com/user-attachments/files/18547063/Briefing.pdf)
 
